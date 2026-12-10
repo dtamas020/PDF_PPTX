@@ -26,6 +26,8 @@ jobs:
         run: npm ci
 
       - name: Build standalone executable
+        env:
+          APP_VERSION: ${{ github.ref_name }}
         run: npm run package:win
 
       - name: Create GitHub release

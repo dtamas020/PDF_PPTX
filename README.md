@@ -24,6 +24,8 @@ Minden diához 1 másodperces FADE áttűnés van beállítva.
 
 A PNG-k készülése közben a program kiírja minden elkészült oldal képének fájlnevét.
 
+Az exe részleteinél a cég neve, a kiadás verziója és a GitHub-repozitórium címe is megjelenik.
+
 A konvertálás végén a program megvárja az Enter billentyűt, mielőtt bezárul.
 
 ## Ghostscript egyedi útvonalának beállítása
