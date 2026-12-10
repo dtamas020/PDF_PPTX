@@ -7,7 +7,7 @@
     "dev": "tsx src/index.ts",
     "dev_svg": "tsx src/index_svg.ts",
     "build": "tsc",
-    "package:win": "esbuild src/index.ts --bundle --platform=node --target=node22 --format=cjs --supported:dynamic-import=false --outfile=dist/pdf-to-pptx.cjs && pkg dist/pdf-to-pptx.cjs --target node22-win-x64 --output dist/pdf-to-pptx.exe && node scripts/set-exe-metadata.mjs",
+    "package:win": "esbuild src/index.ts --bundle --platform=node --target=node22 --format=cjs --supported:dynamic-import=false --outfile=dist/pdf-to-pptx.cjs && pkg dist/pdf-to-pptx.cjs --target node22-win-x64 --output dist/PDF_PPTX.exe && node scripts/set-exe-metadata.mjs",
     "start": "node dist/index.js"
   },
   "keywords": [],

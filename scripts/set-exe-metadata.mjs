@@ -38,7 +38,7 @@ const fileVersion = versionComponents.join(".");
 const executablePath = path.join(
   projectDirectory,
   "dist",
-  "pdf-to-pptx.exe"
+  "PDF_PPTX.exe"
 );
 const executable = PELibrary.NtExecutable.from(
   await readFile(executablePath)
@@ -64,8 +64,8 @@ for (const versionInfo of versionInfoEntries) {
       FileVersion: fileVersion,
       ProductName: "PDF to PPTX",
       ProductVersion: releaseVersion,
-      OriginalFilename: "pdf-to-pptx.exe",
-      InternalName: "pdf-to-pptx",
+      OriginalFilename: "PDF_PPTX.exe",
+      InternalName: "PDF_PPTX",
       Comments: "https://github.com/dtamas020/PDF_PPTX",
     });
   }

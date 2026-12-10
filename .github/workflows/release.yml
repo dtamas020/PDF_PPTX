@@ -33,4 +33,4 @@ jobs:
       - name: Create GitHub release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$env:GITHUB_REF_NAME" ".\dist\pdf-to-pptx.exe" ".\gs10080w64_installer.exe" --title "$env:GITHUB_REF_NAME" --notes "Windows x64 standalone executable and Ghostscript installer."
+        run: gh release create "$env:GITHUB_REF_NAME" ".\dist\PDF_PPTX.exe" ".\gs10080w64_installer.exe" --title "$env:GITHUB_REF_NAME" --notes "Windows x64 standalone executable and Ghostscript installer."

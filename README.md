@@ -10,9 +10,9 @@
 
 ## Használat
 
-1. Töltsd le a `pdf-to-pptx.exe` fájlt és a `gs10080w64_installer.exe` telepítőt a GitHub Release oldaláról.
+1. Töltsd le a `PDF_PPTX.exe` fájlt és a `gs10080w64_installer.exe` telepítőt a GitHub Release oldaláról.
 2. Futtasd a Ghostscript telepítőjét (`gs10080...exe`), és fejezd be a telepítést.
-3. Indítsd el a `pdf-to-pptx.exe` programot.
+3. Indítsd el a `PDF_PPTX.exe` programot.
 4. A megjelenő ablakban válaszd ki a konvertálandó PDF-fájlt.
 5. A program minden PDF-oldalból egy képalapú PowerPoint-diát készít.
 
@@ -44,10 +44,10 @@ Ideiglenes beállításhoz add meg az útvonalat ugyanabban a PowerShell-ablakba
 ```powershell
 $env:GS_EXECUTABLE = "C:\Program Files\gs\gs10.08.0\bin\gswin64c.exe"
 & $env:GS_EXECUTABLE -version
-.\pdf-to-pptx.exe
+.\PDF_PPTX.exe
 ```
 
-A `-version` paranccsal ellenőrizheted, hogy a Ghostscript elindul-e. Az útvonalat cseréld a saját telepítési helyedre; a `pdf-to-pptx.exe` elérési útját is igazítsd ahhoz, ahová letöltötted.
+A `-version` paranccsal ellenőrizheted, hogy a Ghostscript elindul-e. Az útvonalat cseréld a saját telepítési helyedre; a `PDF_PPTX.exe` elérési útját is igazítsd ahhoz, ahová letöltötted.
 
 Tartós, csak a saját Windows-felhasználódra érvényes beállításhoz futtasd:
 
